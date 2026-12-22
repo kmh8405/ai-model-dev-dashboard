@@ -4,141 +4,141 @@
       "model_name": "GPT-6.3 Astra (Max)",
       "organization": "openai",
       "rank": 1,
-      "rating": 1545.2478133731245,
-      "vote_count": 4143
+      "rating": 1547.456451595716,
+      "vote_count": 5008
     },
     {
       "model_name": "Gemini 4 Carbon (High)",
       "organization": "google",
       "rank": 2,
-      "rating": 1537.3505517145636,
-      "vote_count": 12069
+      "rating": 1538.6930577853627,
+      "vote_count": 12857
     },
     {
       "model_name": "Gemini 4 Argon (High)",
       "organization": "google",
       "rank": 3,
-      "rating": 1530.9041021840017,
-      "vote_count": 44564
+      "rating": 1531.2355509568765,
+      "vote_count": 44426
     },
     {
       "model_name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
       "rank": 4,
-      "rating": 1523.5120610088952,
-      "vote_count": 13829
-    },
-    {
-      "model_name": "Claude Opus 5.5 (High)",
-      "organization": "anthropic",
-      "rank": 5,
-      "rating": 1510.7505394334635,
-      "vote_count": 24236
+      "rating": 1524.1264588842605,
+      "vote_count": 14782
     },
     {
       "model_name": "Claude Fable 5.1 (Max)",
       "organization": "anthropic",
-      "rank": 6,
-      "rating": 1510.6728545653655,
-      "vote_count": 27156
+      "rank": 5,
+      "rating": 1511.0999295747567,
+      "vote_count": 27422
     },
     {
-      "model_name": "Claude Opus 5 (Max)",
+      "model_name": "Claude Opus 5.5 (High)",
       "organization": "anthropic",
-      "rank": 7,
-      "rating": 1506.2909733046056,
-      "vote_count": 35311
+      "rank": 6,
+      "rating": 1510.4751662754186,
+      "vote_count": 24612
     },
     {
       "model_name": "Gemini 4 Hydrogen (xHigh)",
       "organization": "google",
+      "rank": 7,
+      "rating": 1506.6021389722941,
+      "vote_count": 13898
+    },
+    {
+      "model_name": "Claude Opus 5 (Max)",
+      "organization": "anthropic",
       "rank": 8,
-      "rating": 1505.9908958808091,
-      "vote_count": 12936
+      "rating": 1506.2225238813933,
+      "vote_count": 35301
     },
     {
       "model_name": "Muse Wonder (Max)",
       "organization": "meta",
       "rank": 9,
-      "rating": 1504.8162470022035,
-      "vote_count": 24740
+      "rating": 1505.4882280573588,
+      "vote_count": 25614
     },
     {
       "model_name": "Gemini Helium (xHigh)",
       "organization": "google",
       "rank": 10,
-      "rating": 1502.7734238382734,
-      "vote_count": 5582
+      "rating": 1503.9145420648908,
+      "vote_count": 5576
     },
     {
       "model_name": "Claude Opus 5 (High)",
       "organization": "anthropic",
       "rank": 11,
-      "rating": 1502.1442638941664,
-      "vote_count": 72828
+      "rating": 1502.2324317985492,
+      "vote_count": 72762
     },
     {
       "model_name": "Claude Opus 4.6 (High)",
       "organization": "anthropic",
       "rank": 12,
-      "rating": 1501.5912864856948,
-      "vote_count": 83742
+      "rating": 1501.4398527689566,
+      "vote_count": 83673
     },
     {
       "model_name": "Gemini 3.8 Flash (High)",
       "organization": "google",
       "rank": 13,
-      "rating": 1499.1340329411107,
-      "vote_count": 108650
+      "rating": 1500.2295776350581,
+      "vote_count": 116289
     },
     {
       "model_name": "Claude Opus 4.6",
       "organization": "anthropic",
       "rank": 14,
-      "rating": 1496.6563418431888,
-      "vote_count": 88547
+      "rating": 1496.535025402583,
+      "vote_count": 88456
     },
     {
       "model_name": "Muse Spark 1.3 (Max)",
       "organization": "meta",
       "rank": 15,
-      "rating": 1492.3677012233259,
-      "vote_count": 38714
+      "rating": 1492.6969105215483,
+      "vote_count": 39576
     },
     {
       "model_name": "MiMo-V2.6-Pro",
       "organization": "xiaomi",
       "rank": 16,
-      "rating": 1491.7466294221208,
+      "rating": 1492.2069646049276,
       "vote_count": 4024
     },
     {
       "model_name": "Claude Fable 5 (High)",
       "organization": "anthropic",
       "rank": 17,
-      "rating": 1491.5538087662082,
-      "vote_count": 45001
+      "rating": 1491.7702205043292,
+      "vote_count": 44974
     },
     {
       "model_name": "Claude Opus 4.7 (High)",
       "organization": "anthropic",
       "rank": 18,
-      "rating": 1489.931725339545,
-      "vote_count": 63760
+      "rating": 1489.9878229085934,
+      "vote_count": 63708
     },
     {
       "model_name": "Gemini 3.7 Flash (High)",
       "organization": "google",
       "rank": 19,
-      "rating": 1489.6905195180325,
-      "vote_count": 32829
+      "rating": 1489.8088468506585,
+      "vote_count": 32798
     },
     {
       "model_name": "Qwen3.8-Max",
       "organization": "alibaba",
       "rank": 20,
-      "rating": 1486.3037674989414,
-      "vote_count": 48751
+      "rating": 1486.0375504793537,
+      "vote_count": 49666
     }
   ],
   "coding": [
@@ -146,141 +146,141 @@
       "model_name": "GPT-6.3 Astra (Max)",
       "organization": "openai",
       "rank": 1,
-      "rating": 1561.6730863529833,
-      "vote_count": 574
-    },
-    {
-      "model_name": "Gemini 4 Neon (xHigh)",
-      "organization": "google",
-      "rank": 2,
-      "rating": 1548.3154199964292,
-      "vote_count": 2865
+      "rating": 1566.4913138731545,
+      "vote_count": 761
     },
     {
       "model_name": "Gemini 4 Carbon (High)",
       "organization": "google",
+      "rank": 2,
+      "rating": 1548.995238562692,
+      "vote_count": 2584
+    },
+    {
+      "model_name": "Gemini 4 Neon (xHigh)",
+      "organization": "google",
       "rank": 3,
-      "rating": 1547.4648728467218,
-      "vote_count": 2408
+      "rating": 1548.4901489404456,
+      "vote_count": 3084
     },
     {
       "model_name": "Gemini 4 Argon (High)",
       "organization": "google",
       "rank": 4,
-      "rating": 1544.2184849026003,
-      "vote_count": 9454
+      "rating": 1544.5894079188515,
+      "vote_count": 9434
     },
     {
       "model_name": "Gemini Helium (xHigh)",
       "organization": "google",
       "rank": 5,
-      "rating": 1541.1885271320202,
-      "vote_count": 825
+      "rating": 1539.1854689119868,
+      "vote_count": 850
     },
     {
       "model_name": "Claude Opus 5.5 (High)",
       "organization": "anthropic",
       "rank": 6,
-      "rating": 1538.5910436329336,
-      "vote_count": 5065
+      "rating": 1537.5436798288952,
+      "vote_count": 5142
     },
     {
       "model_name": "Claude Opus 4.6",
       "organization": "anthropic",
       "rank": 7,
-      "rating": 1533.8930163607492,
-      "vote_count": 24351
+      "rating": 1533.861673450691,
+      "vote_count": 24313
     },
     {
       "model_name": "MiMo-V2.6-Pro",
       "organization": "xiaomi",
       "rank": 8,
-      "rating": 1532.7896687835,
-      "vote_count": 1072
+      "rating": 1533.5519266100114,
+      "vote_count": 1073
     },
     {
       "model_name": "Claude Opus 5 (Max)",
       "organization": "anthropic",
       "rank": 9,
-      "rating": 1531.2913247368224,
-      "vote_count": 8723
-    },
-    {
-      "model_name": "Claude Opus 4.6 (High)",
-      "organization": "anthropic",
-      "rank": 10,
-      "rating": 1531.0583286763367,
-      "vote_count": 21555
+      "rating": 1531.3450676336643,
+      "vote_count": 8719
     },
     {
       "model_name": "Claude Opus 5 (High)",
       "organization": "anthropic",
+      "rank": 10,
+      "rating": 1530.8212051730552,
+      "vote_count": 18496
+    },
+    {
+      "model_name": "Claude Opus 4.6 (High)",
+      "organization": "anthropic",
       "rank": 11,
-      "rating": 1530.7924885559464,
-      "vote_count": 18510
+      "rating": 1530.7624481481926,
+      "vote_count": 21545
     },
     {
       "model_name": "Claude Fable 5.1 (Max)",
       "organization": "anthropic",
       "rank": 12,
-      "rating": 1527.5639052710408,
-      "vote_count": 5041
+      "rating": 1528.51137210559,
+      "vote_count": 5095
     },
     {
       "model_name": "Muse Wonder (Max)",
       "organization": "meta",
       "rank": 13,
-      "rating": 1524.4336832212443,
-      "vote_count": 5512
+      "rating": 1524.5959664451989,
+      "vote_count": 5720
     },
     {
       "model_name": "Claude Opus 4.7 (High)",
       "organization": "anthropic",
       "rank": 14,
-      "rating": 1519.1303204831033,
-      "vote_count": 18208
+      "rating": 1519.3833236668675,
+      "vote_count": 18179
     },
     {
       "model_name": "Claude Fable 5 (High)",
       "organization": "anthropic",
       "rank": 15,
-      "rating": 1518.319216176967,
-      "vote_count": 11537
+      "rating": 1518.4547714527052,
+      "vote_count": 11527
     },
     {
       "model_name": "Claude Opus 4.7",
       "organization": "anthropic",
       "rank": 16,
-      "rating": 1515.3332601699872,
-      "vote_count": 18431
+      "rating": 1515.7469215909518,
+      "vote_count": 18377
     },
     {
       "model_name": "Gemini 4 Hydrogen (xHigh)",
       "organization": "google",
       "rank": 17,
-      "rating": 1511.2857208419582,
-      "vote_count": 2602
+      "rating": 1511.719023401441,
+      "vote_count": 2816
     },
     {
       "model_name": "Muse Spark 1.3 (Max)",
       "organization": "meta",
       "rank": 18,
-      "rating": 1510.1738806761136,
-      "vote_count": 9179
+      "rating": 1510.2765468246052,
+      "vote_count": 9383
+    },
+    {
+      "model_name": "GLM-5.3-Flash",
+      "organization": "zai",
+      "rank": 19,
+      "rating": 1509.0227601994989,
+      "vote_count": 17272
     },
     {
       "model_name": "Muse Ember 1.0 (Max)",
       "organization": "meta",
-      "rank": 19,
-      "rating": 1510.1607750095695,
-      "vote_count": 2762
-    },
-    {
-      "model_name": "Gemini 3.8 Flash (High)",
-      "organization": "google",
       "rank": 20,
-      "rating": 1509.7532969958388,
-      "vote_count": 24816
+      "rating": 1508.761473879043,
+      "vote_count": 2986
     }
   ],
   "math": [
@@ -288,239 +288,153 @@
       "model_name": "GPT-6.3 Astra (Max)",
       "organization": "openai",
       "rank": 1,
-      "rating": 1588.7917184458283,
-      "vote_count": 217
+      "rating": 1586.186241179985,
+      "vote_count": 239
     },
     {
       "model_name": "Gemini 4 Argon (High)",
       "organization": "google",
       "rank": 2,
-      "rating": 1540.191744464746,
-      "vote_count": 2342
-    },
-    {
-      "model_name": "Gemini 4 Carbon (High)",
-      "organization": "google",
-      "rank": 3,
-      "rating": 1537.11535944796,
-      "vote_count": 548
+      "rating": 1539.7197876271998,
+      "vote_count": 2348
     },
     {
       "model_name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
+      "rank": 3,
+      "rating": 1538.8390924704352,
+      "vote_count": 625
+    },
+    {
+      "model_name": "Gemini 4 Carbon (High)",
+      "organization": "google",
       "rank": 4,
-      "rating": 1535.2393414321405,
-      "vote_count": 592
+      "rating": 1537.2205827207922,
+      "vote_count": 571
     },
     {
       "model_name": "Claude Opus 5 (High)",
       "organization": "anthropic",
       "rank": 5,
-      "rating": 1531.9185688186612,
-      "vote_count": 3469
-    },
-    {
-      "model_name": "Claude Fable 5.1 (Max)",
-      "organization": "anthropic",
-      "rank": 6,
-      "rating": 1530.425820064295,
-      "vote_count": 1327
-    },
-    {
-      "model_name": "Claude Opus 5 (Max)",
-      "organization": "anthropic",
-      "rank": 7,
-      "rating": 1529.7260218959138,
-      "vote_count": 1685
+      "rating": 1532.527533579615,
+      "vote_count": 3471
     },
     {
       "model_name": "Gemini 4 Hydrogen (xHigh)",
       "organization": "google",
+      "rank": 6,
+      "rating": 1531.6139814131666,
+      "vote_count": 676
+    },
+    {
+      "model_name": "Claude Fable 5.1 (Max)",
+      "organization": "anthropic",
+      "rank": 7,
+      "rating": 1530.2185513228524,
+      "vote_count": 1331
+    },
+    {
+      "model_name": "Claude Opus 5 (Max)",
+      "organization": "anthropic",
       "rank": 8,
-      "rating": 1527.8583303538956,
-      "vote_count": 642
+      "rating": 1529.8673805440992,
+      "vote_count": 1683
     },
     {
       "model_name": "Gemini 3.8 Flash (High)",
       "organization": "google",
       "rank": 9,
-      "rating": 1521.1603358559917,
-      "vote_count": 5525
+      "rating": 1521.140063360863,
+      "vote_count": 5745
     },
     {
       "model_name": "Claude Opus 4.6 (High)",
       "organization": "anthropic",
       "rank": 10,
-      "rating": 1517.9967866822585,
-      "vote_count": 4295
+      "rating": 1518.084559336155,
+      "vote_count": 4289
     },
     {
       "model_name": "Claude Fable 5 (High)",
       "organization": "anthropic",
       "rank": 11,
-      "rating": 1516.9230310500445,
+      "rating": 1517.353002308787,
       "vote_count": 2217
     },
     {
       "model_name": "Claude Opus 5.5 (High)",
       "organization": "anthropic",
       "rank": 12,
-      "rating": 1515.1789484964918,
-      "vote_count": 1239
+      "rating": 1513.8972806090628,
+      "vote_count": 1251
     },
     {
       "model_name": "Gemini Helium (xHigh)",
       "organization": "google",
       "rank": 13,
-      "rating": 1512.2398857425549,
-      "vote_count": 262
+      "rating": 1511.0629911853828,
+      "vote_count": 265
     },
     {
       "model_name": "Claude Opus 4.6",
       "organization": "anthropic",
       "rank": 14,
-      "rating": 1510.5438563948298,
-      "vote_count": 4779
-    },
-    {
-      "model_name": "Gemini 3.7 Flash (High)",
-      "organization": "google",
-      "rank": 15,
-      "rating": 1507.408950023188,
-      "vote_count": 1660
+      "rating": 1510.2533127457855,
+      "vote_count": 4775
     },
     {
       "model_name": "GLM-5.3-Flash",
       "organization": "zai",
-      "rank": 16,
-      "rating": 1506.7816087374063,
-      "vote_count": 3530
+      "rank": 15,
+      "rating": 1508.2399711409737,
+      "vote_count": 3616
     },
     {
-      "model_name": "Qwen3.8-Max",
-      "organization": "alibaba",
-      "rank": 17,
-      "rating": 1505.8137405828438,
-      "vote_count": 2453
+      "model_name": "Gemini 3.7 Flash (High)",
+      "organization": "google",
+      "rank": 16,
+      "rating": 1507.6983924697836,
+      "vote_count": 1658
     },
     {
       "model_name": "Gemini 3.5 Flash (High)",
       "organization": "google",
-      "rank": 18,
-      "rating": 1505.7405687511166,
+      "rank": 17,
+      "rating": 1505.9252458369879,
       "vote_count": 2299
+    },
+    {
+      "model_name": "Qwen3.8-Max",
+      "organization": "alibaba",
+      "rank": 18,
+      "rating": 1505.8966676463074,
+      "vote_count": 2473
     },
     {
       "model_name": "Gemini 3.6 Flash (High)",
       "organization": "google",
       "rank": 19,
-      "rating": 1503.9403648015148,
-      "vote_count": 1686
+      "rating": 1503.9512697270554,
+      "vote_count": 1685
     },
     {
-      "model_name": "Claude Fable 5.2 (Max)",
-      "organization": "anthropic",
+      "model_name": "GLM-5.3 (Max)",
+      "organization": "zai",
       "rank": 20,
-      "rating": 1502.814687058848,
-      "vote_count": 541
+      "rating": 1500.0651576128716,
+      "vote_count": 1903
     }
   ],
   "changelog": {
-    "previous_snapshot_date": "2026-12-15",
-    "current_snapshot_date": "2026-12-18",
-    "headline": "GPT-6.3 Astra (Max)이 Math 부문 1위로 새로 진입했습니다",
+    "previous_snapshot_date": "2026-12-18",
+    "current_snapshot_date": "2026-12-20",
+    "headline": "Gemini 4 Hydrogen (xHigh)이 Math 부문 8위→6위로 올라섰습니다",
     "overall": {
       "moved": [
         {
-          "model_name": "Claude Opus 5 (Max)",
-          "from_rank": 8,
-          "to_rank": 7
-        },
-        {
-          "model_name": "Gemini 4 Hydrogen (xHigh)",
-          "from_rank": 7,
-          "to_rank": 8
-        },
-        {
-          "model_name": "Claude Opus 5 (High)",
-          "from_rank": 10,
-          "to_rank": 11
-        },
-        {
-          "model_name": "Claude Opus 4.6 (High)",
-          "from_rank": 11,
-          "to_rank": 12
-        },
-        {
-          "model_name": "Gemini 3.8 Flash (High)",
-          "from_rank": 12,
-          "to_rank": 13
-        },
-        {
-          "model_name": "Claude Opus 4.6",
-          "from_rank": 13,
-          "to_rank": 14
-        },
-        {
-          "model_name": "Muse Spark 1.3 (Max)",
-          "from_rank": 14,
-          "to_rank": 15
-        },
-        {
-          "model_name": "MiMo-V2.6-Pro",
-          "from_rank": 15,
-          "to_rank": 16
-        },
-        {
-          "model_name": "Claude Fable 5 (High)",
-          "from_rank": 16,
-          "to_rank": 17
-        },
-        {
-          "model_name": "Claude Opus 4.7 (High)",
-          "from_rank": 17,
-          "to_rank": 18
-        },
-        {
-          "model_name": "Gemini 3.7 Flash (High)",
-          "from_rank": 18,
-          "to_rank": 19
-        },
-        {
-          "model_name": "Qwen3.8-Max",
-          "from_rank": 19,
-          "to_rank": 20
-        }
-      ],
-      "entered": [
-        {
-          "model_name": "Gemini Helium (xHigh)",
-          "rank": 10
-        }
-      ],
-      "dropped": [
-        {
-          "model_name": "Muse Spark 1.2 (xHigh)",
-          "last_rank": 20
-        }
-      ]
-    },
-    "coding": {
-      "moved": [
-        {
-          "model_name": "Claude Opus 5 (High)",
-          "from_rank": 9,
-          "to_rank": 11
-        },
-        {
-          "model_name": "Gemini 4 Neon (xHigh)",
-          "from_rank": 3,
-          "to_rank": 2
-        },
-        {
-          "model_name": "Gemini 4 Carbon (High)",
-          "from_rank": 2,
-          "to_rank": 3
+          "model_name": "Claude Fable 5.1 (Max)",
+          "from_rank": 6,
+          "to_rank": 5
         },
         {
           "model_name": "Claude Opus 5.5 (High)",
@@ -528,78 +442,56 @@
           "to_rank": 6
         },
         {
-          "model_name": "Claude Opus 4.6",
-          "from_rank": 6,
+          "model_name": "Gemini 4 Hydrogen (xHigh)",
+          "from_rank": 8,
           "to_rank": 7
         },
         {
-          "model_name": "MiMo-V2.6-Pro",
+          "model_name": "Claude Opus 5 (Max)",
           "from_rank": 7,
           "to_rank": 8
+        }
+      ],
+      "entered": [],
+      "dropped": []
+    },
+    "coding": {
+      "moved": [
+        {
+          "model_name": "Gemini 4 Carbon (High)",
+          "from_rank": 3,
+          "to_rank": 2
         },
         {
-          "model_name": "Claude Opus 5 (Max)",
-          "from_rank": 8,
-          "to_rank": 9
+          "model_name": "Gemini 4 Neon (xHigh)",
+          "from_rank": 2,
+          "to_rank": 3
         },
         {
-          "model_name": "Claude Fable 5.1 (Max)",
+          "model_name": "Claude Opus 5 (High)",
           "from_rank": 11,
-          "to_rank": 12
+          "to_rank": 10
         },
         {
-          "model_name": "Muse Wonder (Max)",
-          "from_rank": 12,
-          "to_rank": 13
+          "model_name": "Claude Opus 4.6 (High)",
+          "from_rank": 10,
+          "to_rank": 11
         },
         {
-          "model_name": "Claude Opus 4.7 (High)",
-          "from_rank": 13,
-          "to_rank": 14
-        },
-        {
-          "model_name": "Claude Fable 5 (High)",
-          "from_rank": 14,
-          "to_rank": 15
-        },
-        {
-          "model_name": "Claude Opus 4.7",
-          "from_rank": 15,
-          "to_rank": 16
-        },
-        {
-          "model_name": "Gemini 4 Hydrogen (xHigh)",
-          "from_rank": 16,
-          "to_rank": 17
-        },
-        {
-          "model_name": "Muse Spark 1.3 (Max)",
-          "from_rank": 17,
-          "to_rank": 18
-        },
-        {
-          "model_name": "Gemini 3.8 Flash (High)",
+          "model_name": "Muse Ember 1.0 (Max)",
           "from_rank": 19,
           "to_rank": 20
         }
       ],
       "entered": [
         {
-          "model_name": "Gemini Helium (xHigh)",
-          "rank": 5
-        },
-        {
-          "model_name": "Muse Ember 1.0 (Max)",
+          "model_name": "GLM-5.3-Flash",
           "rank": 19
         }
       ],
       "dropped": [
         {
-          "model_name": "Muse Ember (Max)",
-          "last_rank": 18
-        },
-        {
-          "model_name": "GLM-5.3-Flash",
+          "model_name": "Gemini 3.8 Flash (High)",
           "last_rank": 20
         }
       ]
@@ -607,103 +499,60 @@
     "math": {
       "moved": [
         {
-          "model_name": "Gemini 3.5 Flash (High)",
-          "from_rank": 15,
-          "to_rank": 18
+          "model_name": "Gemini 4 Hydrogen (xHigh)",
+          "from_rank": 8,
+          "to_rank": 6
         },
         {
           "model_name": "Gemini 4 Neon (xHigh)",
-          "from_rank": 2,
+          "from_rank": 4,
+          "to_rank": 3
+        },
+        {
+          "model_name": "Gemini 4 Carbon (High)",
+          "from_rank": 3,
           "to_rank": 4
         },
         {
           "model_name": "Claude Fable 5.1 (Max)",
-          "from_rank": 4,
-          "to_rank": 6
-        },
-        {
-          "model_name": "Claude Opus 4.6",
-          "from_rank": 12,
-          "to_rank": 14
-        },
-        {
-          "model_name": "Gemini 3.7 Flash (High)",
-          "from_rank": 13,
-          "to_rank": 15
-        },
-        {
-          "model_name": "GLM-5.3-Flash",
-          "from_rank": 14,
-          "to_rank": 16
-        },
-        {
-          "model_name": "Gemini 3.6 Flash (High)",
-          "from_rank": 17,
-          "to_rank": 19
-        },
-        {
-          "model_name": "Claude Fable 5.2 (Max)",
-          "from_rank": 18,
-          "to_rank": 20
-        },
-        {
-          "model_name": "Gemini 4 Argon (High)",
-          "from_rank": 1,
-          "to_rank": 2
-        },
-        {
-          "model_name": "Claude Opus 5 (Max)",
           "from_rank": 6,
           "to_rank": 7
         },
         {
-          "model_name": "Gemini 4 Hydrogen (xHigh)",
+          "model_name": "Claude Opus 5 (Max)",
           "from_rank": 7,
           "to_rank": 8
         },
         {
-          "model_name": "Gemini 3.8 Flash (High)",
-          "from_rank": 8,
-          "to_rank": 9
+          "model_name": "GLM-5.3-Flash",
+          "from_rank": 16,
+          "to_rank": 15
         },
         {
-          "model_name": "Claude Opus 4.6 (High)",
-          "from_rank": 9,
-          "to_rank": 10
+          "model_name": "Gemini 3.7 Flash (High)",
+          "from_rank": 15,
+          "to_rank": 16
         },
         {
-          "model_name": "Claude Fable 5 (High)",
-          "from_rank": 10,
-          "to_rank": 11
-        },
-        {
-          "model_name": "Claude Opus 5.5 (High)",
-          "from_rank": 11,
-          "to_rank": 12
+          "model_name": "Gemini 3.5 Flash (High)",
+          "from_rank": 18,
+          "to_rank": 17
         },
         {
           "model_name": "Qwen3.8-Max",
-          "from_rank": 16,
-          "to_rank": 17
+          "from_rank": 17,
+          "to_rank": 18
         }
       ],
       "entered": [
         {
-          "model_name": "GPT-6.3 Astra (Max)",
-          "rank": 1
-        },
-        {
-          "model_name": "Gemini Helium (xHigh)",
-          "rank": 13
+          "model_name": "GLM-5.3 (Max)",
+          "rank": 20
         }
       ],
       "dropped": [
         {
-          "model_name": "Claude Opus 4.7 (High)",
-          "last_rank": 19
-        },
-        {
-          "model_name": "GLM-5.3 (Max)",
+          "model_name": "Claude Fable 5.2 (Max)",
           "last_rank": 20
         }
       ]
