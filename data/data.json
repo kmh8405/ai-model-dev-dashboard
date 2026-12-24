@@ -458,11 +458,6 @@
     "coding": {
       "moved": [
         {
-          "model_name": "Muse Ember 1.0 (Max)",
-          "from_rank": 19,
-          "to_rank": 20
-        },
-        {
           "model_name": "Gemini 4 Carbon (High)",
           "from_rank": 3,
           "to_rank": 2
@@ -481,6 +476,11 @@
           "model_name": "Claude Opus 4.6 (High)",
           "from_rank": 10,
           "to_rank": 11
+        },
+        {
+          "model_name": "Muse Ember 1.0 (Max)",
+          "from_rank": 19,
+          "to_rank": 20
         }
       ],
       "entered": [
@@ -504,26 +504,6 @@
           "to_rank": 6
         },
         {
-          "model_name": "Gemini 4 Neon (xHigh)",
-          "from_rank": 4,
-          "to_rank": 3
-        },
-        {
-          "model_name": "Gemini 4 Carbon (High)",
-          "from_rank": 3,
-          "to_rank": 4
-        },
-        {
-          "model_name": "Claude Fable 5.1 (Max)",
-          "from_rank": 6,
-          "to_rank": 7
-        },
-        {
-          "model_name": "Claude Opus 5 (Max)",
-          "from_rank": 7,
-          "to_rank": 8
-        },
-        {
           "model_name": "GLM-5.3-Flash",
           "from_rank": 16,
           "to_rank": 15
@@ -542,6 +522,26 @@
           "model_name": "Qwen3.8-Max",
           "from_rank": 17,
           "to_rank": 18
+        },
+        {
+          "model_name": "Gemini 4 Neon (xHigh)",
+          "from_rank": 4,
+          "to_rank": 3
+        },
+        {
+          "model_name": "Gemini 4 Carbon (High)",
+          "from_rank": 3,
+          "to_rank": 4
+        },
+        {
+          "model_name": "Claude Fable 5.1 (Max)",
+          "from_rank": 6,
+          "to_rank": 7
+        },
+        {
+          "model_name": "Claude Opus 5 (Max)",
+          "from_rank": 7,
+          "to_rank": 8
         }
       ],
       "entered": [
